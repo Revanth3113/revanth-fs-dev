@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Single scrolling page at `/`: sections are components in `src/components/site/`, composed in `src/routes/index.tsx`. Why: the site is one page with anchor navigation.
+- All site copy lives in `src/lib/content.ts`; components render from it. Why: one place to update text, links and the photo/resume URLs.
+- The contact form's rules live in `src/lib/contact-schema.ts` and are shared by the browser form and the server function. Why: one validation source.
