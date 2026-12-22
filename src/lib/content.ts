@@ -15,7 +15,7 @@ export const profile = {
   resumeHref: null as string | null,
   resumeFilename: "Revanth-Mandala-Resume.pdf",
   // Set to the photo's URL once it is supplied; null shows the initials placeholder.
-  photoUrl: null as string | null,
+  photoUrl: "/profile.jpg" as string | null,
 } as const;
 
 export const navItems = [
