@@ -1,6 +1,9 @@
 // All site copy lives here so the page and the resume stay in sync.
 // No phone number anywhere: the owner asked for none on the site or resume.
 
+import resumeAsset from "@/assets/Revanth-Mandala-Resume.pdf.asset.json";
+import portraitAsset from "@/assets/revanth-mandala-portrait.jpg.asset.json";
+
 export const profile = {
   name: "Revanth Reddy Mandala",
   firstNames: "Revanth Reddy",
@@ -11,11 +14,11 @@ export const profile = {
   linkedin: { label: "linkedin.com/in/revanth-mandala-78881120a", href: "https://www.linkedin.com/in/revanth-mandala-78881120a" },
   github: { label: "github.com/Revanth3113", href: "https://github.com/Revanth3113" },
   location: "Newark, DE",
-  // Set to the PDF's URL once Revanth uploads his own resume; null shows the button as unavailable.
-  resumeHref: null as string | null,
+  // Revanth's own resume with the phone number removed; null shows the button as unavailable.
+  resumeHref: resumeAsset.url as string | null,
   resumeFilename: "Revanth-Mandala-Resume.pdf",
-  // Set to the photo's URL once it is supplied; null shows the initials placeholder.
-  photoUrl: "/profile.jpg" as string | null,
+  // Pre-cropped to the 4:5 frame of the opening section; null shows the initials placeholder.
+  photoUrl: portraitAsset.url as string | null,
 } as const;
 
 export const navItems = [
@@ -30,8 +33,9 @@ export const navItems = [
 
 export const about = {
   bio: [
-    "I'm a Full Stack Engineer at The Institutes with 8+ years of experience building intuitive web applications. I apply UI design principles and technology to solve real-world problems and improve people's lives.",
-    "I collaborate closely with engineers, product managers and stakeholders, and I'm always learning.",
+    "I'm a Full Stack Engineer at The Institutes with 8+ years of experience building digital products that are as powerful behind the scenes as they are intuitive to use.",
+    "I love transforming complex ideas into elegant, scalable solutions, whether it's architecting modern applications, crafting seamless user experiences, or breathing new life into legacy platforms.",
+    "My approach blends thoughtful design, clean code, and modern engineering practices. I thrive on collaboration, enjoy tackling challenging problems, and stay curious about emerging technologies that push what's possible on the web.",
   ],
   focus: ["React and Node.js development", "UI/UX design", "Legacy modernization", "Accessibility"],
   education: [
@@ -71,7 +75,7 @@ export const experience: readonly ExperienceEntry[] = [
     id: "bny-pershing",
     role: "Senior Full Stack Web Developer",
     company: "BNY Pershing",
-    period: "Jul 2024 – Apr 2026",
+    period: "Jul 2024 – Mar 2026",
     summary:
       "Led an Angular 16 migration, built a React funds transfer app, and delivered Node.js and Spring Boot APIs with Kafka.",
     tags: ["Angular 16", "React", "Node.js", "Spring Boot", "Kafka"],
@@ -93,44 +97,20 @@ export const experience: readonly ExperienceEntry[] = [
     tags: [".NET Core", "Node.js", "REST APIs"],
   },
   {
-    id: "iqvia",
-    role: "Full Stack Web Developer",
-    company: "IQVIA via IT Resources",
-    period: "May 2021 – Aug 2021",
-    summary: "Built healthcare dashboards.",
-    tags: ["Dashboards", "Healthcare"],
-  },
-  {
     id: "sentaca",
     role: "Full Stack Web Developer",
     company: "Sentaca",
-    period: "Nov 2020 – May 2021",
+    period: "Nov 2020 – Aug 2021",
     summary: "Built telecom analytics interfaces.",
     tags: ["Analytics", "Telecom"],
-  },
-  {
-    id: "optimity",
-    role: "Full Stack Web Developer",
-    company: "Optimity Advisors via IT Resources",
-    period: "Apr 2020 – Oct 2020",
-    summary: "Delivered an Angular upgrade and server-side rendering.",
-    tags: ["Angular", "SSR"],
   },
   {
     id: "rwj",
     role: "Full Stack Web Developer",
     company: "RWJ Barnabas Health",
-    period: "Sep 2019 – Feb 2020",
+    period: "Sep 2019 – Oct 2020",
     summary: "Built accessible healthcare dashboards and APIs.",
     tags: ["Accessibility", "Dashboards", "APIs"],
-  },
-  {
-    id: "mta",
-    role: "Full Stack Web Developer",
-    company: "MTA New York",
-    period: "Aug 2018 – Aug 2019",
-    summary: "Built public transit applications.",
-    tags: ["Public transit"],
   },
 ];
 

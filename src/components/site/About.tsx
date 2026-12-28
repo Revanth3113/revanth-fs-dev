@@ -13,7 +13,7 @@ const facts = [
 
 export function About() {
   return (
-    <Section id="about" eyebrow="01 / About" title="About">
+    <Section id="about" eyebrow="01 / About Me" title="About Me">
       <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal>
           <div className="space-y-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
